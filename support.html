@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support — SubCalm</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #1c1c1e;
+      background: #f2f2f7;
+      padding: 24px 16px 64px;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .app-name {
+      font-size: 13px;
+      font-weight: 600;
+      color: #007aff;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #1c1c1e;
+      margin-bottom: 24px;
+    }
+
+    .section-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: #8e8e93;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin: 36px 0 12px;
+    }
+
+    .card-group {
+      background: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    details {
+      border-top: 1px solid #e5e5ea;
+    }
+
+    details:first-child {
+      border-top: none;
+    }
+
+    summary {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 20px;
+      font-weight: 600;
+      font-size: 15px;
+      color: #1c1c1e;
+      cursor: pointer;
+      list-style: none;
+      user-select: none;
+      gap: 12px;
+    }
+
+    summary::-webkit-details-marker { display: none; }
+
+    summary::after {
+      content: "+";
+      font-size: 20px;
+      font-weight: 300;
+      color: #007aff;
+      flex-shrink: 0;
+      transition: transform 0.2s;
+    }
+
+    details[open] summary::after {
+      transform: rotate(45deg);
+    }
+
+    .answer {
+      padding: 0 20px 18px;
+      color: #3a3a3c;
+      font-size: 15px;
+    }
+
+    .answer p { margin-bottom: 10px; }
+    .answer p:last-child { margin-bottom: 0; }
+
+    .answer ol, .answer ul {
+      padding-left: 20px;
+      margin-bottom: 10px;
+    }
+
+    .answer li { margin-bottom: 5px; }
+
+    .answer strong { color: #1c1c1e; }
+
+    .answer a {
+      color: #007aff;
+      text-decoration: none;
+    }
+    .answer a:hover { text-decoration: underline; }
+
+    .contact-card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 28px 24px;
+      margin-top: 12px;
+      text-align: center;
+    }
+
+    .contact-card h2 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .contact-card p {
+      color: #3a3a3c;
+      margin-bottom: 16px;
+      font-size: 15px;
+    }
+
+    .contact-card a.email-btn {
+      display: inline-block;
+      background: #007aff;
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 12px 28px;
+      border-radius: 980px;
+      text-decoration: none;
+    }
+
+    .contact-card a.email-btn:hover {
+      background: #005ecc;
+    }
+
+    .contact-card .note {
+      margin-top: 14px;
+      font-size: 13px;
+      color: #8e8e93;
+    }
+
+    @media (max-width: 480px) {
+      h1 { font-size: 24px; }
+      summary { font-size: 14px; padding: 14px 16px; }
+      .answer { padding: 0 16px 16px; font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="app-name">SubCalm</div>
+    <h1>Support</h1>
+
+    <!-- FAQ: Reminders -->
+    <div class="section-label">Reminders</div>
+    <div class="card-group">
+
+      <details>
+        <summary>I'm not receiving renewal reminders</summary>
+        <div class="answer">
+          <p>SubCalm sends local notifications from your device. Please check the following:</p>
+          <ol>
+            <li>Open <strong>iPhone Settings → SubCalm → Notifications</strong> and confirm notifications are enabled.</li>
+            <li>In SubCalm, go to <strong>Settings</strong> and make sure "Reminders" is turned on.</li>
+            <li>Check that <strong>Do Not Disturb</strong> or <strong>Focus</strong> mode is not blocking notifications.</li>
+            <li>Make sure the subscription's <strong>Next Renewal Date</strong> is set correctly — reminders are scheduled based on that date.</li>
+          </ol>
+          <p>Reminders are delivered by your device and are best-effort. If your device is off or low on battery at the scheduled time, delivery is not guaranteed.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>How far in advance are reminders sent?</summary>
+        <div class="answer">
+          <p>By default, reminders are sent <strong>3 days before</strong> each renewal.</p>
+          <p>With the lifetime unlock, you can change this to anywhere from <strong>1 to 30 days</strong> before. Go to <strong>Settings → Defaults</strong> to change the default, or edit an individual subscription to set a custom reminder timing for that subscription.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>I edited a subscription but the reminder didn't update</summary>
+        <div class="answer">
+          <p>When you save an edit to a subscription, SubCalm automatically cancels the old reminder and schedules a new one. If you believe a reminder is stale, try the following:</p>
+          <ol>
+            <li>Open the subscription and tap <strong>Edit</strong>.</li>
+            <li>Tap <strong>Update</strong> without making any changes.</li>
+          </ol>
+          <p>This forces SubCalm to reschedule the notification with the current renewal date.</p>
+        </div>
+      </details>
+
+    </div>
+
+    <!-- FAQ: Subscriptions & Data -->
+    <div class="section-label">Subscriptions &amp; Data</div>
+    <div class="card-group">
+
+      <details>
+        <summary>I accidentally deleted a subscription. Can I restore it?</summary>
+        <div class="answer">
+          <p>Unfortunately, deleted subscriptions cannot be recovered. SubCalm stores all data locally on your device with no server backup.</p>
+          <p>If you want to keep a subscription but stop seeing it in your lists, use <strong>Archive</strong> instead of Delete — archived subscriptions are hidden from the main list but not permanently removed. You can find them by tapping the filter icon and enabling "Show Archived."</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Will I lose my data if I reinstall the app?</summary>
+        <div class="answer">
+          <p>Yes. Uninstalling SubCalm removes all locally stored data. If your iPhone is backed up to iCloud or iTunes/Finder, app data may be included in that backup and could be restored when you reinstall.</p>
+          <p>SubCalm does not have its own cloud sync — data backup depends entirely on your iPhone backup settings.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>How do I archive a subscription?</summary>
+        <div class="answer">
+          <p>Open the subscription from the Subscriptions tab, then scroll down to the <strong>Actions</strong> section and tap <strong>Archive</strong>. Archived subscriptions are removed from your totals and lists but are not deleted.</p>
+          <p>To view archived subscriptions, tap the filter icon (top-left of the Subscriptions tab) and enable <strong>Show Archived</strong>.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Can I track subscriptions in different currencies?</summary>
+        <div class="answer">
+          <p>Yes. Each subscription can have its own currency. When your subscriptions use different currencies, the Home screen shows totals in your default currency setting.</p>
+          <p>You can change the default currency in <strong>Settings → Defaults → Currency</strong>.</p>
+        </div>
+      </details>
+
+    </div>
+
+    <!-- FAQ: Purchase -->
+    <div class="section-label">Lifetime Unlock</div>
+    <div class="card-group">
+
+      <details>
+        <summary>How do I restore my purchase on a new device?</summary>
+        <div class="answer">
+          <ol>
+            <li>Sign in to the App Store with the same Apple ID you used when you purchased.</li>
+            <li>Open SubCalm and go to the <strong>Settings</strong> tab.</li>
+            <li>Tap <strong>Restore Purchase</strong>.</li>
+          </ol>
+          <p>Your lifetime unlock will be restored at no charge. If it doesn't restore, make sure you're signed in with the correct Apple ID.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>What's included in the free tier?</summary>
+        <div class="answer">
+          <p>The free tier includes:</p>
+          <ul>
+            <li>Up to 5 active subscriptions</li>
+            <li>Monthly and yearly cost totals</li>
+            <li>Keep / Cancel / Maybe status tracking</li>
+            <li>Basic local reminders (3 days before, fixed)</li>
+            <li>No ads. No account required.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details>
+        <summary>What does the lifetime unlock add?</summary>
+        <div class="answer">
+          <p>The lifetime unlock is a one-time purchase that adds:</p>
+          <ul>
+            <li>Unlimited subscriptions</li>
+            <li>Calendar view of all upcoming renewals</li>
+            <li>Custom reminder timing (1–30 days before each renewal)</li>
+            <li>Advanced sorting and filtering</li>
+          </ul>
+          <p>There is no monthly or yearly fee. Pay once, use forever.</p>
+        </div>
+      </details>
+
+    </div>
+
+    <!-- Contact -->
+    <div class="section-label">Contact</div>
+    <div class="contact-card">
+      <h2>Still need help?</h2>
+      <p>Send us an email and we'll get back to you as soon as we can.</p>
+      <a href="mailto:tsumikiapps@gmail.com" class="email-btn">tsumikiapps@gmail.com</a>
+      <p class="note">We're a small indie team. We read every message.</p>
+    </div>
+
+  </div>
+</body>
+</html>
